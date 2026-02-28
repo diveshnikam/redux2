@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profile Management App</title>
+  </head>
+  <body>
+    <h1>Profile Management App</h1>
+
+    <h1>Add Profile</h1>
+
+    <input type="number" id="profileId" placeholder="ID" />
+    <input type="text" id="profileName" placeholder="Name" />
+    <input type="number" id="profileAge" placeholder="Age" />
+    <button id="addProfileBtn">Add Profile</button>
+
+    <h1>Remove Profile</h1>
+
+    <input type="number" id="removeProfileId" placeholder="ID" />
+    <button id="removeProfileBtn">Remove Profile</button>
+
+    <ul id="profileList"></ul>
+
+    <h2>Average Age: <span id="averageAgeDisplay">0</span></h2>
+
+    <script src="https://unpkg.com/redux@4.2.1/dist/redux.min.js"></script>
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
